@@ -1,4 +1,4 @@
-FROM apfesta/mixednutz-app-server:2.1.35
+FROM apfesta/mixednutz-app-server:2.1.36
 #bump
 
 ENV VERSION=1.0.0
