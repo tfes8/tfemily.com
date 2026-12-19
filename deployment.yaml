@@ -133,20 +133,10 @@ spec:
             secretKeyRef: 
               key: DISCORD_TOKEN
               name: tfemily-discord-secret
-        - name: BLUESKY_HANDLE
-          valueFrom:
-            secretKeyRef: 
-              key: BLUESKY_HANDLE
-              name: tfemily-bluesky-secret
         - name: BLUESKY_PDS_HOST
           valueFrom:
             secretKeyRef: 
               key: BLUESKY_PDS_HOST
-              name: tfemily-bluesky-secret
-        - name: BLUESKY_PASSWORD
-          valueFrom:
-            secretKeyRef: 
-              key: BLUESKY_PASSWORD
               name: tfemily-bluesky-secret
         - name: PATREON_CLIENT_ID
           valueFrom:
